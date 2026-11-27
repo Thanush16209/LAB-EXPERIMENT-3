@@ -5,202 +5,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Foodie - Online Food Ordering</title>
-
+    <title>Foodie - Food Ordering Website</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Website Header -->
+    <!-- Header -->
     <header class="header">
 
-        <h2 class="logo">Foodie<span>.</span></h2>
+        <h2>Foodie.</h2>
 
-        <nav class="navbar">
+        <nav>
             <a href="#home">Home</a>
             <a href="#categories">Categories</a>
             <a href="#restaurants">Restaurants</a>
             <a href="#contact">Contact</a>
         </nav>
 
-        <a href="#restaurants" class="header-btn">Order Now</a>
-
     </header>
 
-
-    <!-- Hero Section -->
     <main>
 
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <p class="small-title">DELICIOUS FOOD, DELIVERED FAST</p>
+        <!-- Welcome Section -->
+        <section class="hero" id="home">
 
             <h1>Discover Your Favourite Food</h1>
 
-            <p>
-                Explore the best restaurants around you
-                and enjoy delicious meals at your home.
-            </p>
+            <p>Explore restaurants and enjoy delicious food.</p>
 
-            <a href="#restaurants" class="main-btn">
-                Explore Restaurants
-            </a>
+            <a href="#restaurants">Explore Restaurants</a>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- Food Categories -->
-    <section class="categories" id="categories">
+        <!-- Categories -->
+        <section id="categories">
 
-        <h2>Explore Categories</h2>
+            <h2>Food Categories</h2>
 
-        <p class="section-description">
-            Choose your favourite food category.
-        </p>
+            <div class="categories">
 
-        <div class="category-container">
+                <div>
+                    <h3>🍕 Pizza</h3>
+                </div>
 
-            <div class="category-card">
-                <span>🍕</span>
-                <h3>Pizza</h3>
+                <div>
+                    <h3>🍔 Burgers</h3>
+                </div>
+
+                <div>
+                    <h3>🍜 Noodles</h3>
+                </div>
+
+                <div>
+                    <h3>🍰 Desserts</h3>
+                </div>
+
             </div>
 
-            <div class="category-card">
-                <span>🍔</span>
-                <h3>Burgers</h3>
-            </div>
-
-            <div class="category-card">
-                <span>🍜</span>
-                <h3>Noodles</h3>
-            </div>
-
-            <div class="category-card">
-                <span>🍰</span>
-                <h3>Desserts</h3>
-            </div>
-
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- Restaurant Section -->
-    <section class="restaurants" id="restaurants">
+        <!-- Restaurant Section -->
+        <section id="restaurants">
 
-        <h2>Popular Restaurants</h2>
+            <h2>Popular Restaurants</h2>
 
-        <p class="section-description">
-            Discover restaurants loved by food lovers.
-        </p>
+            <div class="restaurant-grid">
 
-        <div class="restaurant-grid">
-
-            <article class="restaurant-card">
-                <div class="food-image">🍕</div>
-                <div class="card-content">
+                <article class="card">
+                    <h2>🍕</h2>
                     <h3>Pizza Palace</h3>
-                    <p>Italian • Pizza</p>
-                    <div class="details">
-                        <span>⭐ 4.5</span>
-                        <span>30 min</span>
-                    </div>
-                    <button>Order Now</button>
-                </div>
-            </article>
+                    <p>Italian Food</p>
+                    <p>Rating: 4.5</p>
+                    <a href="#contact">Order Now</a>
+                </article>
 
-
-            <article class="restaurant-card">
-                <div class="food-image">🍔</div>
-                <div class="card-content">
+                <article class="card">
+                    <h2>🍔</h2>
                     <h3>Burger House</h3>
-                    <p>Fast Food • Burgers</p>
-                    <div class="details">
-                        <span>⭐ 4.3</span>
-                        <span>25 min</span>
-                    </div>
-                    <button>Order Now</button>
-                </div>
-            </article>
+                    <p>Fast Food</p>
+                    <p>Rating: 4.3</p>
+                    <a href="#contact">Order Now</a>
+                </article>
 
-
-            <article class="restaurant-card">
-                <div class="food-image">🍜</div>
-                <div class="card-content">
+                <article class="card">
+                    <h2>🍜</h2>
                     <h3>Noodle Corner</h3>
-                    <p>Chinese • Noodles</p>
-                    <div class="details">
-                        <span>⭐ 4.6</span>
-                        <span>35 min</span>
-                    </div>
-                    <button>Order Now</button>
-                </div>
-            </article>
+                    <p>Chinese Food</p>
+                    <p>Rating: 4.6</p>
+                    <a href="#contact">Order Now</a>
+                </article>
 
-
-            <article class="restaurant-card">
-                <div class="food-image">🍗</div>
-                <div class="card-content">
+                <article class="card">
+                    <h2>🍗</h2>
                     <h3>Chicken Hub</h3>
-                    <p>Non-Veg • Chicken</p>
-                    <div class="details">
-                        <span>⭐ 4.4</span>
-                        <span>20 min</span>
-                    </div>
-                    <button>Order Now</button>
-                </div>
-            </article>
+                    <p>Chicken Items</p>
+                    <p>Rating: 4.4</p>
+                    <a href="#contact">Order Now</a>
+                </article>
 
-
-            <article class="restaurant-card">
-                <div class="food-image">🍛</div>
-                <div class="card-content">
+                <article class="card">
+                    <h2>🍛</h2>
                     <h3>Spice Kitchen</h3>
-                    <p>Indian • Biryani</p>
-                    <div class="details">
-                        <span>⭐ 4.7</span>
-                        <span>30 min</span>
-                    </div>
-                    <button>Order Now</button>
-                </div>
-            </article>
+                    <p>Indian Food</p>
+                    <p>Rating: 4.7</p>
+                    <a href="#contact">Order Now</a>
+                </article>
 
-
-            <article class="restaurant-card">
-                <div class="food-image">🍰</div>
-                <div class="card-content">
+                <article class="card">
+                    <h2>🍰</h2>
                     <h3>Sweet Treats</h3>
-                    <p>Bakery • Desserts</p>
-                    <div class="details">
-                        <span>⭐ 4.2</span>
-                        <span>15 min</span>
-                    </div>
-                    <button>Order Now</button>
-                </div>
-            </article>
+                    <p>Bakery Items</p>
+                    <p>Rating: 4.2</p>
+                    <a href="#contact">Order Now</a>
+                </article>
 
-        </div>
+            </div>
 
-    </section>
+        </section>
 
     </main>
 
 
     <!-- Footer -->
     <footer id="contact">
-
-        <h3>Foodie.</h3>
-
-        <p>Good Food. Good Mood.</p>
-
-        <p>© 2026 Foodie. All Rights Reserved.</p>
-
+        <p>Foodie. All Rights Reserved.</p>
     </footer>
 
 </body>
